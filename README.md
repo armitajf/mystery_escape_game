@@ -1,10 +1,30 @@
 # Mystery Escape Game
-A simple text-based adventure game where the player wakes up in a looked room and tries to escape by finding a key
+
+## Description
+Mystery Escape Game is a text-based adventure game written in Python Players explore a mysterious room search for hidden objects and try to escape by making the right choices
+
+
+# Features
+- Explore a mysterious room
+- Check the door and look under the table
+- Find hidden clues
+- Ask for hints
+- Make decisions to escape the room
 
 ## How To Run
-1. Make sure Python is installed
-2. Open the project folder in the terminal
-3. Run the following command:
+1. Install python on your computer
+2. Clone this repository
+```bash
+git clone https://github.com/armitajf/mystery_escape_game.git
+```
+3. Open the project folder
+4. Run the game
 ```bash
 python main.py
 ```
+
+## Screenshots
+![alt text](screenshots/png.png)
+
+## Contributors
+- Armita Jafarpoor
