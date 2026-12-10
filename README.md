@@ -1,3 +1,5 @@
+## Projects
+
 # Mystery Escape Game
 
 ## Description
@@ -10,6 +12,16 @@ Mystery Escape Game is a text-based adventure game written in Python Players exp
 - Find hidden clues
 - Ask for hints
 - Make decisions to escape the room
+
+### Technologies
+- Python
+- Git
+- GitHub
+**Version:** v1.1.0
+**Repository:**
+https://github.com/armitajf/mystery_escape_game
+**Live Website:**
+https://armitajf.github.io/mystery_escape_game/
 
 ## How To Run
 1. Install python on your computer
