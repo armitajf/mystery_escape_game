@@ -23,6 +23,11 @@ git clone https://github.com/armitajf/mystery_escape_game.git
 python main.py
 ```
 
+## Requirements
+- Python 3.15
+- A code editor such ad visual studio code
+
+
 ## Screenshots
 ![alt text](screenshots/png.png)
 
